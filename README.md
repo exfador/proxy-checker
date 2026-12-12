@@ -10,3 +10,5 @@
 
 > [!IMPORTANT]
 > Работайте только с адресами, которые вы вправе проверять. Не добавляйте в публичные отчёты адреса частных сетей, пароли и данные доступа.
+
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-drugie-proekty-2309.svg" alt="Другие проекты" align="middle">](https://github.com/exfador?tab=repositories)
