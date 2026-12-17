@@ -1,5 +1,3 @@
-![Proxy Checker](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-proxy-checker.png)
-
 # Проверка списка прокси на Python
 
 Бесплатная версия обрабатывает список в несколько потоков и убирает повторяющиеся записи. Исходный список хранится в текстовом файле.
